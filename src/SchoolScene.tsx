@@ -1,0 +1,10 @@
+export default function SchoolScene(){return <svg viewBox="0 0 500 340" role="img" aria-label="ภาพประกอบโรงเรียนและหนังสือหน้ายิ้มในสวนสีพาสเทล">
+ <ellipse cx="252" cy="309" rx="205" ry="18" fill="#b5d7cc" opacity=".35"/>
+ <circle cx="369" cy="79" r="49" fill="#ffe4a8"/><g fill="white"><path d="M38 80a24 24 0 0 1 46-8 18 18 0 0 1 28 19H30a12 12 0 0 1 8-11"/><path d="M369 133a26 26 0 0 1 50-9 20 20 0 0 1 32 22h-94a14 14 0 0 1 12-13"/></g>
+ <path d="M77 294v-93" stroke="#b79076" strokeWidth="12" strokeLinecap="round"/><g fill="#a9cdb3"><circle cx="70" cy="193" r="38"/><circle cx="94" cy="217" r="29"/><circle cx="50" cy="224" r="29"/></g>
+ <rect x="136" y="167" width="240" height="131" rx="12" fill="#fff8ed"/><path d="m116 172 139-86 140 86Z" fill="#324b68"/><path d="m136 172 119-70 121 70Z" fill="#455f7b"/><rect x="224" y="224" width="62" height="74" rx="28" fill="#f1c7ae"/><path d="M255 236v62" stroke="#d1a48d" strokeWidth="3"/>
+ <g fill="#c8e9ed" stroke="#8badbc" strokeWidth="3"><rect x="155" y="190" width="38" height="40" rx="8"/><rect x="315" y="190" width="38" height="40" rx="8"/></g><g stroke="#8badbc" strokeWidth="2"><path d="M174 190v40m-19-20h38m141-20v40m-19-20h38"/></g>
+ <circle cx="255" cy="159" r="22" fill="#fff7e7"/><path d="M255 144v15l10 6" fill="none" stroke="#324b68" strokeWidth="4" strokeLinecap="round"/>
+ <g transform="translate(321 231) rotate(9)"><rect width="94" height="78" rx="16" fill="#f4bfae"/><rect x="8" y="-6" width="86" height="76" rx="14" fill="#ffded0"/><path d="M20 8v48" stroke="#eab5a4" strokeWidth="3"/><circle cx="46" cy="33" r="3" fill="#324b68"/><circle cx="72" cy="33" r="3" fill="#324b68"/><path d="M52 43q8 8 15 0" stroke="#324b68" strokeWidth="3" fill="none" strokeLinecap="round"/><ellipse cx="39" cy="42" rx="7" ry="4" fill="#f2aaa3"/><ellipse cx="79" cy="42" rx="7" ry="4" fill="#f2aaa3"/></g>
+ <g fill="#8db69c"><ellipse cx="116" cy="292" rx="12" ry="25" transform="rotate(-30 116 292)"/><ellipse cx="133" cy="291" rx="10" ry="21" transform="rotate(25 133 291)"/></g><g fill="#e8bc80"><path d="m118 113 4 10 11 3-11 4-4 10-4-10-10-4 10-3Z"/><path d="m421 209 3 8 9 3-9 3-3 9-3-9-9-3 9-3Z"/></g>
+</svg>}
